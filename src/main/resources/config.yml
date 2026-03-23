@@ -1,0 +1,13 @@
+# TradePlusPlus Configuration
+
+# Maximum number of shops a player can own (0 = unlimited)
+max-shops-per-player: 10
+
+# Can a shop owner trade at their own shop?
+allow-own-shop-trade: false
+
+# The identifier tag on line 1 of the sign (case-insensitive)
+sign-identifier: "[trade]"
+
+# Color code for the Trade++ tag on the sign
+shop-color: "&6"

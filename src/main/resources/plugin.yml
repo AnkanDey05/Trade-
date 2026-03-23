@@ -1,0 +1,37 @@
+name: TradePlusPlus
+version: '${version}'
+main: com.yourname.tradeplusplus.TradePlusPlus
+api-version: '1.21'
+description: A barter-based chest shop plugin for Minecraft
+authors:
+  - YourName
+
+commands:
+  tradeplusplus:
+    description: TradePlusPlus shop management commands
+    usage: /tradeplusplus <help|list|remove|info>
+    aliases:
+      - tpp
+  sell:
+    description: Create a Trade++ shop by looking at a sign
+    usage: /sell <item|hand> <qty> <buyItem|hand> <qty>
+    aliases: []
+  trade:
+    description: Find nearby Trade++ shops
+    usage: /trade nearby
+    aliases: []
+  myshops:
+    description: View all your shops with stock and earnings
+    usage: /myshops
+    aliases: []
+
+permissions:
+  tradeplusplus.create:
+    description: Allows creating Trade++ shops
+    default: true
+  tradeplusplus.trade:
+    description: Allows trading at Trade++ shops
+    default: true
+  tradeplusplus.admin:
+    description: Bypass protection, remove any shop, manage all shops
+    default: op
